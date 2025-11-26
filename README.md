@@ -1,13 +1,13 @@
 # Group 6 - Distributed Chat & Notification System
 
-This is a minimal but complete implementation of your COSC4437 group project:
+COSC4437 group project:
 
-- Real-time chat via MQTT
-- User presence and notifications
-- Message persistence using SQLite
-- Admin monitoring panel (Flask)
-- File transfer using MQTT with chunked base64 payloads
-- XML-RPC service for simple remote calls and metrics
+Real-time chat via MQTT
+User presence and notifications
+Message persistence using SQLite
+Admin monitoring panel (Flask)
+File transfer using MQTT with chunked base64 payloads
+XML-RPC service for simple remote calls and metrics
 
 ## Project Structure
 
@@ -74,8 +74,8 @@ python -m server.admin_panel
 ```
 
 Then open `http://localhost:5000/` in your browser to see:
-- Online users
-- Recent messages
+Online users
+Recent messages
 
 ## 4. Run Chat Clients
 
@@ -87,9 +87,9 @@ python -m client.chat_client
 
 Enter a username when prompted.
 
-- Type a message and press Enter to send chat.
-- Use `/file path/to/file` to send a file.
-- Use `/quit` or `/exit` to leave; your presence is updated to `offline`.
+Type a message and press Enter to send chat.
+Use `/file path/to/file` to send a file.
+Use `/quit` or `/exit` to leave; your presence is updated to `offline`.
 
 Received files are stored under `downloads/`.
 
@@ -103,6 +103,5 @@ This demonstrates calling the remote RPC server to fetch stats.
 
 ---
 
-This codebase is designed to map directly to your proposal features and
-course topics (client-server, threads, message queues, RPC, persistence,
-admin monitoring, and file transfer).
+This codebase is designed to map features: client-server, threads, message queues, RPC, persistence,
+admin monitoring, and file transfer.
